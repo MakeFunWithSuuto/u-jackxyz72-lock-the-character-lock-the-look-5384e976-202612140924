@@ -1,0 +1,10 @@
+{
+  "title": "Lock the Character, Lock the Look — 6-Step Reusable AI Animation Formula (998 chars)",
+  "competition": "u-jackxyz72-lock-the-character-lock-the-look-5384e976",
+  "entrypoint": "main.ts",
+  "output_file": "/output/entry.txt",
+  "chars": 998,
+  "bytes": 998,
+  "ascii_only": true,
+  "entry_txt": "1.SHEET: Gray 4-view turnaround + expression/pose sheet. Lock original hero (e.g. Mira): face (freckles), hair (bob), outfit+3 hex colors (navy), left prop, 5.5-head proportions.\n2.CONTINUITY: Fix seed/setup, ref 0.8, LoRA 0.75/adapter 0.7; pin wardrobe, prop & 1 BG plate/scene. Re-anchor cuts to sheet (chain <=2 end-frames); hold eyeline/180deg.\n3.SOUND FIRST: Lock voice ID/EQ; record dialogue (+0.3s pad) for timing. Lip-sync lit 3/4 face (<=40ms jaw mask). Ambience bed; cue SFX to hits, BGM swells/drops to beats (duck lines).\n4.PROMPT: \"[CHAR], [SCENE], [ACTION], [CAM], [LIGHT], [STYLE]. NEG: extra limbs, drift, flicker, text.\" Approve low-res keyframes; animate 3-4s to audio.\n5.QC/EXPORT (locked cut): Detail-safe 2x upscale, interp off on fast limbs, inpaint flaws, deflicker, match grade+grain. Export 1080p 24fps CFR H.264 18Mbps, AAC 48k/256k, -14 LUFS.\n6.FIXES: Drift->raise ref/LoRA, re-anchor; Flicker->cut motion, lock light; Sync->reaction cut/trim; Muddy->duck BGM, prune SFX."
+}
